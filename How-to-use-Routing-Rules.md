@@ -7,18 +7,23 @@
 **Guidelines:**
 
 If you want to add a domain, enter the following code:
+
 `domain:yoursite.com,`
 
 If you want to add subdomains of a domain, enter the following code:
+
 `domain:*.yoursite.com,`
 
 If you want to add a domain extension, enter a code similar to the following:
+
 `domain:*.ir,`
 
 If you want to add an IP, enter the following code:
+
 `geoip:192.168.1.5,`
 
 If you want to add an IP range, enter the following code:
+
 `geoip:192.168.1.*,`
 
 _Note: Each code should be placed on a separate line and end with a comma._
