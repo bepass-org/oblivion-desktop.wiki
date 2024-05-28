@@ -26,5 +26,5 @@ If you want to add an IP range, enter the following code:
 
 `geoip:192.168.1.*,`
 
-_Note: Each code should be placed on a separate line and end with a comma._
+**Note:** _Each code should be placed on a separate line and end with a comma._
 
