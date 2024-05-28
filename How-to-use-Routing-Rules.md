@@ -16,7 +16,7 @@ If you want to add subdomains of a domain, enter the following code:
 
 If you want to add a domain extension, enter a code similar to the following:
 
-`domain:*.ir,`
+`domain:*.cn,`
 
 If you want to add an IP, enter the following code:
 
