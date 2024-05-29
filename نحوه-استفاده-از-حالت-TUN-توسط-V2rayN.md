@@ -9,6 +9,7 @@
 `socks://127.0.0.1:8086#OblivionDesktop`
 
 * کانفیگ مذکور را انتخاب کرده و Enter بزنید
+* پیکربندی شبکه را در Oblivion Desktop بر روی none قرار دهید
 
 **نکته:**
 _اطمینان حاصل‌کنید که v2rayN, Xray Core و Sing-box Core آپدیت باشند_
