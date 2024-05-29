@@ -1,6 +1,7 @@
 <div dir="rtl">
 
 **مراحل زیر را دنبال کنید :**
+* پیکربندی شبکه را در Oblivion Desktop بر روی none قرار دهید
 * برنامه V2rayN را باز نمایید
 * از تنظیمات برنامه بر روی Run As Administrator کلیک کنید
 * از نوار پایین صفحه Enable Tun را فعال کرده و Set System Proxy را انتخاب نمایید
@@ -9,7 +10,6 @@
 `socks://127.0.0.1:8086#OblivionDesktop`
 
 * کانفیگ مذکور را انتخاب کرده و Enter بزنید
-* پیکربندی شبکه را در Oblivion Desktop بر روی none قرار دهید
 
 **نکته:**
 _اطمینان حاصل‌کنید که v2rayN, Xray Core و Sing-box Core آپدیت باشند_
