@@ -16,4 +16,6 @@ _اطمینان حاصل‌کنید که v2rayN, Xray Core و Sing-box Core آپ
 
 </div>
 
-https://shorturl.at/Dmzsz
+shortLink: https://shorturl.at/Dmzsz
+
+English ver: https://shorturl.at/Mrb5U
