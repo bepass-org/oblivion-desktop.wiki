@@ -5,7 +5,9 @@
 * از تنظیمات برنامه بر روی Run As Administrator کلیک کنید
 * از نوار پایین صفحه Enable Tun را فعال کرده و Set System Proxy را انتخاب نمایید
 * کانفیگ زیر را کپی نموده و در برنامه Paste کنید:
-socks://127.0.0.1:8086#OblivionDesktop
+
+`socks://127.0.0.1:8086#OblivionDesktop`
+
 * کانفیگ مذکور را انتخاب کرده و Enter بزنید
 
 **نکته:**
