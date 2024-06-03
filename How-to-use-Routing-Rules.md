@@ -20,11 +20,11 @@ If you want to add a domain extension, enter a code similar to the following:
 
 If you want to add an IP, enter the following code:
 
-`geoip:192.168.1.5,`
+`ip:192.168.1.5,`
 
 If you want to add an IP range, enter the following code:
 
-`geoip:192.168.1.*,`
+`range:192.168.1.*,`
 
 **Note:** _Each code should be placed on a separate line and end with a comma._
 
