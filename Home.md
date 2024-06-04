@@ -1,4 +1,4 @@
-Welcome to the oblivion-desktop wiki!
+Welcome to the oblivion-desktop wiki 🧡
 
 ## Table of Content
 
