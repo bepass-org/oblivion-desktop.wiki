@@ -1,7 +1,7 @@
 
 ![nekoray](https://github.com/bepass-org/oblivion-desktop/assets/161816667/959ec048-d445-4e8c-98ad-724c9f4cbc82)
 
-نسخه فارسی: 
+نسخه فارسی: https://github.com/bepass-org/oblivion-desktop/wiki/%D8%AA%D8%A7%D9%86%D9%84-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%A8%D8%A7-%D9%86%DA%A9%D9%88%D8%B1%DB%8C
 
 # TUN with nekoray
 
