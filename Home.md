@@ -3,7 +3,7 @@ Welcome to the oblivion-desktop wiki 🧡
 ## Table of Content
 
 
-### Guides / راهنمایی ها
+### Guides / راهنمایی‌ها
 
 - [How to use TUN mode by V2rayN](https://github-com.translate.goog/bepass-org/oblivion-desktop/wiki/%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AD%D8%A7%D9%84%D8%AA-TUN-%D8%AA%D9%88%D8%B3%D8%B7-V2rayN?_x_tr_sl=auto&_x_tr_tl=fa&_x_tr_hl=en&_x_tr_pto=wapp) / [نحوه استفاده از حالت TUN توسط V2rayN](https://github.com/bepass-org/oblivion-desktop/wiki/%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AD%D8%A7%D9%84%D8%AA-TUN-%D8%AA%D9%88%D8%B3%D8%B7-V2rayN)
 
@@ -35,8 +35,8 @@ Welcome to the oblivion-desktop wiki 🧡
 
 برخی از موضوعات مشابه مربوط به ویکی رو اینجا مشاهده کنید: 
 
-https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md  
+https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md#سوالات-متداول
 
 some of other information related to the wiki can be found in: 
 
-https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md
+https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md#frequently-asked-questions
