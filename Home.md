@@ -26,7 +26,9 @@ Welcome to the oblivion-desktop wiki 🧡
 
 - [Windows 7 and 8 Or Entry Point Not Found](https://github.com/bepass-org/oblivion-desktop/issues/76)
 
-- [it connects but stays on getting information / وصل میشه ولی روی دریافت اطلاعات ... گیر میکنه](https://github.com/bepass-org/oblivion-desktop/issues/269)
+- [it connects but stays on getting information / وصل میشه ولی روی دریافت اطلاعات گیر میکنه](https://github.com/bepass-org/oblivion-desktop/issues/269)
+
+- [Resolving Internet Connection / رفع مشکل اتصال در برخی‌از اینترنت‌ها](https://github.com/bepass-org/oblivion-desktop/issues/280#issuecomment-2146222913)
 
  ---
 
