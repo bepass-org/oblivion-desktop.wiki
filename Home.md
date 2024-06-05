@@ -1,3 +1,5 @@
+<div dir="auto">
+
 Welcome to the oblivion-desktop wiki 🧡
 
 ## Table of Content
@@ -40,3 +42,5 @@ https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md#سوالات-م�
 some of other information related to the wiki can be found in: 
 
 https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md#frequently-asked-questions
+
+</div>
