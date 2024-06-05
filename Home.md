@@ -34,7 +34,9 @@ Welcome to the oblivion-desktop wiki 🧡
 
 
 برخی از موضوعات مشابه مربوط به ویکی رو اینجا مشاهده کنید: 
+
 https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md  
 
 some of other information related to the wiki can be found in: 
+
 https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md
