@@ -24,6 +24,8 @@ Welcome to the oblivion-desktop wiki 🧡
 
 - [“Oblivion Desktop” is damaged and can’t be opened](https://github.com/bepass-org/oblivion-desktop/issues/206#issuecomment-2131312223)
 
+- [LaunchProcess: failed to execvp](https://github.com/bepass-org/oblivion-desktop/wiki/LaunchProcess:-failed-to-execvp(Ubuntu-24.04))
+
 - [An attempt was made to access a socket in a way forbidden by its access permissions.](https://github.com/bepass-org/oblivion-desktop/wiki/An-attempt-was-made-to-access-a-socket-in-a-way-forbidden-by-its-access-permissions.)
 
 - [Windows 7 and 8 Or Entry Point Not Found](https://github.com/bepass-org/oblivion-desktop/issues/76)
