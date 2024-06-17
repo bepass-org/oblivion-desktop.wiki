@@ -35,6 +35,7 @@ Welcome to the oblivion-desktop wiki 🧡
 - [Resolving Internet Connection / رفع مشکل اتصال در برخی‌از اینترنت‌ها](https://github.com/bepass-org/oblivion-desktop/issues/280#issuecomment-2146222913)
 
 - [The system proxy on Linux (KDE) does not work properly](https://github.com/bepass-org/oblivion-desktop/wiki/The-system-proxy--on-Linux-(KDE)-does-not-work-properly) / [سیستم پروکسی روی لینوکس(کی‌دی‌ای) به درستی کار نمی‌کند](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%BE%D8%B1%D9%88%DA%A9%D8%B3%DB%8C-%D8%B1%D9%88%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3(%DA%A9%DB%8C%E2%80%8C%D8%AF%DB%8C%E2%80%8C%D8%A7%DB%8C)-%D8%A8%D9%87-%D8%AF%D8%B1%D8%B3%D8%AA%DB%8C-%DA%A9%D8%A7%D8%B1-%D9%86%D9%85%DB%8C%E2%80%8C%DA%A9%D9%86%D8%AF)
+- [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17)
 
  ---
 
