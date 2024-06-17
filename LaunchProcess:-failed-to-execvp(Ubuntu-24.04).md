@@ -1,4 +1,4 @@
-error: 
+⚠️ error: 
 ```
 LaunchProcess: failed to execvp:
 /opt/Oblivion
@@ -7,4 +7,5 @@ LaunchProcess: failed to execvp:
 ```
 
 
-checkout: https://github.com/drata/drata-agent/issues/20#issuecomment-2094848078
+✅ solution:
+https://github.com/drata/drata-agent/issues/20#issuecomment-2094848078
