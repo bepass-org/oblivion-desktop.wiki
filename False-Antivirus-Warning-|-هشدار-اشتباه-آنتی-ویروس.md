@@ -9,6 +9,7 @@
 4. در رابطه با نصب برنامه و عبور از مشکل فعلی، باید ویندوز دیفندر رو به طور موقت غیرفعال کرده و بعد مجدد اقدام به نصب برنامه کنید. برای این‌منطور باید پس‌از ورود به windows security، از منو به بخش virus & threat protection و سپس manage settings شده و گزینه add or remove exculsions رو پیدا کنید. در اون‌بخش بر روی add an exclusion زده و آدرس فولدر برنامه oblivion desktop رو مشخص کنید. در انتها مجدد وارد manage settings شده و چک‌باکس‌های مربوط به آنتی ویروس رو برای مدت محدودی غیرفعال کرده و دوباره برنامه رو در مسیر ازپیش‌تعیین‌شده نصب کنید.
 
 امیدواریم بتونیم مشکل مذکور رو در زمان کوتاهی برطرف کرده و خدشه‌ای در اعتماد شما به وجود نیاد.
+
 ارادتمند
 
 </div>
@@ -24,3 +25,5 @@ In this regard, it is essential to note the following points:
 We hope to resolve this issue quickly and maintain your trust.
 
 Sincerely
+
+[+](https://shorturl.at/Jh0ms)
