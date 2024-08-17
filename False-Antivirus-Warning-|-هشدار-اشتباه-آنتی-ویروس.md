@@ -14,6 +14,8 @@
 
 </div>
 
+<hr />
+
 Unfortunately, Microsoft Windows Defender has recently started displaying a "Potentially unwanted app found" warning when using the Oblivion Desktop app, which has caused concern among users.
 
 In this regard, it is essential to note the following points:
