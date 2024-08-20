@@ -12,6 +12,9 @@
 
 ارادتمند
 
+راهنمای مرتبط‌: 
+https://github.com/bepass-org/oblivion-desktop/issues/495
+
 </div>
 
 <hr />
