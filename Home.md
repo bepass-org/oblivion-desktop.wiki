@@ -22,7 +22,7 @@ Welcome to the oblivion-desktop wiki 🧡
 
 ### Issues / مشکلات
 
-- [“Oblivion Desktop” is damaged and can’t be opened](https://github.com/bepass-org/oblivion-desktop/issues/206#issuecomment-2131312223)
+- [“Oblivion Desktop” is damaged and can’t be opened](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B1%D9%81%D8%B9-%D8%AE%D8%B7%D8%A7%DB%8C-%E2%80%9COblivion-Desktop%E2%80%9D-is-damaged-and-can%E2%80%99t-be-opened)
 
 - [LaunchProcess: failed to execvp](https://github.com/bepass-org/oblivion-desktop/wiki/LaunchProcess:-failed-to-execvp(Ubuntu-24.04))
 
