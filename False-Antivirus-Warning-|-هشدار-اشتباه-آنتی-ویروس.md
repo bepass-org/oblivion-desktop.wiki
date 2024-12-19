@@ -11,6 +11,7 @@
 * پس‌از ورود به windows security، از منو به بخش virus & threat protection و سپس manage settings شده و گزینه add or remove exculsions رو پیدا کنید. در اون‌بخش بر روی add an exclusion زده و آدرس فولدر برنامه oblivion desktop (محل نصب نسخه ستاپ یا قرارگیری نسخه پرتابل) رو مشخص کنید. مجددا بر روی add زده و فولدر برنامه در ورکینگ دایرکتوری رو (که آدرسی مشابه C:\Users\ALL-OR-USER\AppData\Roaming\oblivion-desktop داره) انتخاب کنید. در انتها مجدد وارد manage settings شده و چک‌باکس‌های مربوط به آنتی ویروس رو برای مدت محدودی غیرفعال کرده و دوباره برنامه رو در مسیر ازپیش‌تعیین‌شده نصب کنید.
 
 امیدواریم بتونیم مشکل مذکور رو در آینده نزدیک برطرف کرده و خدشه‌ای در اعتماد شما به وجود نیاد.
+
 ارادتمند
 
 راهنمای مرتبط‌: 
@@ -33,6 +34,7 @@ To resolve the current issue, follow these steps:
 * After opening Windows Security, go to the "Virus & Threat Protection" section from the menu, then click on "Manage settings" and find the "Add or remove exclusions" option. In that section, click on "Add an exclusion" and select the folder path of the Oblivion Desktop program (either the installation folder for the setup version or the location of the portable version). Then click "Add" again and select the program folder in the working directory (which has a path similar to C:\Users\ALL-OR-USER\AppData\Roaming\oblivion-desktop). Finally, go back to "Manage settings" and temporarily disable the antivirus checkboxes, then reinstall the program in the predefined path.
 
 We hope to resolve the mentioned issue in the near future and ensure that your trust remains intact.
+
 Sincerely
 
 [+](https://shorturl.at/Jh0ms)
