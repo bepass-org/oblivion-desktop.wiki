@@ -99,7 +99,7 @@ This configuration combines the endpoint and the connection method. In addition 
 * The `ip` parameter supports values of `v4` and `v6`. If not set, both IPv4 and IPv6 are considered by default.
 * The `license` parameter allows replacing the current license with a new one if specified.
 * The `location` parameter can be used to specify supported country codes for the Psiphon method.
-* The `reserved` parameter defaults to `1`, but in some networks, such as Pars Online, it should be set to `0`.
+* The `reserved` parameter defaults to `1`, but in some networks, such as ParsOnline, it should be set to `0`.
 
 ### Configuration examples:
 
