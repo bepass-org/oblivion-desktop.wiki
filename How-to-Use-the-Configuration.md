@@ -52,3 +52,61 @@
 `oblivion://cfon@162.159.192.199:2506?location=us&reserved=1&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
 
 `oblivion://cfon@162.159.192.199:2506?location=gb&reserved=1&ip=v4`
+
+
+***
+
+<div dir="ltr">
+
+### As of version 2.8 and later, Oblivion Desktop introduces support for configuration of the following:
+
+1. Configuration support for modifying application settings.
+2. Configuration support for adding profiles.
+3. Configuration support for changing the endpoint.
+
+### How do these configurations work?
+
+These configurations simplify sharing via messaging platforms such as Telegram.
+
+### If we want to change the current endpoint, simply use the following format and replace it with the desired endpoint:
+
+</div>
+
+`oblivion://endpoint@188.114.98.74:988`
+
+<div dir="ltr">
+
+### If we want to add a profile, simply use the following format and replace it with the desired endpoint and title:
+
+</div>
+
+`oblivion://profile@162.159.192.199:2506#work`
+
+<div dir="ltr">
+
+### If we want to change both the endpoint and the connection method simultaneously, we can specify the method name in the configuration:
+
+</div>
+
+`oblivion://warp@162.159.192.199:2506`
+
+<div dir="ltr">
+
+This configuration combines the endpoint and the connection method. In addition to changing the endpoint value, we can use `gool` or `cfon` instead of `warp`.
+
+### What other parameters can be configured?
+
+* The `ip` parameter supports values of `v4` and `v6`. If not set, both IPv4 and IPv6 are considered by default.
+* The `license` parameter allows replacing the current license with a new one if specified.
+* The `location` parameter can be used to specify supported country codes for the Psiphon method.
+* The `reserved` parameter defaults to `1`, but in some networks, such as Pars Online, it should be set to `0`.
+
+### Configuration examples:
+
+</div>
+
+`oblivion://gool@engage.cloudflareclient.com:2408?reserved=1&ip=v6`
+
+`oblivion://cfon@162.159.192.199:2506?location=us&reserved=1&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
+
+`oblivion://cfon@162.159.192.199:2506?location=gb&reserved=1&ip=v4`
