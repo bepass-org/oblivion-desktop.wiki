@@ -34,7 +34,7 @@
 
 <div dir="rtl">
 
-این‌کانفیگ از ترکیب اندپوینت و متد اتصال تشکیل شده، که علاوه بر تغییر مقدار اندپوینت، می‌توانیم به جای `warp` از `gool` یا `cfon` استفاده کنیم
+این‌کانفیگ از ترکیب اندپوینت و متد اتصال تشکیل شده، که علاوه بر تغییر مقدار اندپوینت، می‌توانیم به جای `warp` از `gool` یا `psiphon` استفاده کنیم
 
 ### چه پارامترهای دیگری در کانفیگ تنظیمات وجود دارد؟
 
@@ -49,9 +49,9 @@
 
 `oblivion://gool@engage.cloudflareclient.com:2408?reserved=1&ip=v6`
 
-`oblivion://cfon@188.114.97.242:1002?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
+`oblivion://psiphon@188.114.97.242:1002?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
 
-`oblivion://cfon@188.114.97.242:1002?location=gb&reserved=1&ip=v4`
+`oblivion://psiphon@188.114.97.242:1002?location=gb&reserved=1&ip=v4`
 
 
 ***
@@ -92,7 +92,7 @@ These configurations simplify sharing via messaging platforms such as Telegram.
 
 <div dir="ltr">
 
-This configuration combines the endpoint and the connection method. In addition to changing the endpoint value, we can use `gool` or `cfon` instead of `warp`.
+This configuration combines the endpoint and the connection method. In addition to changing the endpoint value, we can use `gool` or `psiphon` instead of `warp`.
 
 ### What other parameters can be configured?
 
@@ -107,9 +107,9 @@ This configuration combines the endpoint and the connection method. In addition 
 
 `oblivion://gool@engage.cloudflareclient.com:2408?reserved=1&ip=v6`
 
-`oblivion://cfon@188.114.97.242:1002?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
+`oblivion://psiphon@188.114.97.242:1002?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
 
-`oblivion://cfon@188.114.97.242:1002?location=gb&reserved=1&ip=v4`
+`oblivion://psiphon@188.114.97.242:1002?location=gb&reserved=1&ip=v4`
 
 
 ***
