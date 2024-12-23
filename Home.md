@@ -19,6 +19,8 @@ Welcome to the oblivion-desktop wiki 🧡
 
 - [رفع مشکل سایفون در مرورگر کروم](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B1%D9%81%D8%B9-%D9%85%D8%B4%DA%A9%D9%84-%D8%B3%D8%A7%DB%8C%D9%81%D9%88%D9%86-%D8%AF%D8%B1-%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%DA%A9%D8%B1%D9%88%D9%85)
 
+- [How to Use the Configuration / نحوه استفاده از کانفیگ](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Use-the-Configuration)
+
 
 ### Issues / مشکلات
 
