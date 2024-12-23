@@ -14,7 +14,7 @@
 
 </div>
 
-`oblivion://endpoint@188.114.98.74:988`
+`oblivion://endpoint@188.114.97.242:1002`
 
 <div dir="rtl">
 
@@ -22,7 +22,7 @@
 
 </div>
 
-`oblivion://profile@162.159.192.199:2506#work`
+`oblivion://profile@188.114.97.242:1002:2506#work`
 
 <div dir="rtl">
 
@@ -30,7 +30,7 @@
 
 </div>
 
-`oblivion://warp@162.159.192.199:2506`
+`oblivion://warp@188.114.97.242:1002`
 
 <div dir="rtl">
 
@@ -49,9 +49,9 @@
 
 `oblivion://gool@engage.cloudflareclient.com:2408?reserved=1&ip=v6`
 
-`oblivion://cfon@162.159.192.199:2506?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
+`oblivion://cfon@188.114.97.242:1002?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
 
-`oblivion://cfon@162.159.192.199:2506?location=gb&reserved=1&ip=v4`
+`oblivion://cfon@188.114.97.242:1002?location=gb&reserved=1&ip=v4`
 
 
 ***
@@ -72,7 +72,7 @@ These configurations simplify sharing via messaging platforms such as Telegram.
 
 </div>
 
-`oblivion://endpoint@188.114.98.74:988`
+`oblivion://endpoint@188.114.97.242:1002`
 
 <div dir="ltr">
 
@@ -80,7 +80,7 @@ These configurations simplify sharing via messaging platforms such as Telegram.
 
 </div>
 
-`oblivion://profile@162.159.192.199:2506#work`
+`oblivion://profile@188.114.97.242:1002#work`
 
 <div dir="ltr">
 
@@ -88,7 +88,7 @@ These configurations simplify sharing via messaging platforms such as Telegram.
 
 </div>
 
-`oblivion://warp@162.159.192.199:2506`
+`oblivion://warp@188.114.97.242:1002`
 
 <div dir="ltr">
 
@@ -107,9 +107,9 @@ This configuration combines the endpoint and the connection method. In addition 
 
 `oblivion://gool@engage.cloudflareclient.com:2408?reserved=1&ip=v6`
 
-`oblivion://cfon@162.159.192.199:2506?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
+`oblivion://cfon@188.114.97.242:1002?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
 
-`oblivion://cfon@162.159.192.199:2506?location=gb&reserved=1&ip=v4`
+`oblivion://cfon@188.114.97.242:1002?location=gb&reserved=1&ip=v4`
 
 
 ***
