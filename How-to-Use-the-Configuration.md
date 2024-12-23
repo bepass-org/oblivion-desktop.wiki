@@ -51,4 +51,4 @@
 
 `oblivion://cfon@162.159.192.199:2506?location=us&reserved=1&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
 
-`oblivion://psiphon@162.159.192.199:2506?location=gb&reserved=1&ip=v4`
+`oblivion://cfon@162.159.192.199:2506?location=gb&reserved=1&ip=v4`
