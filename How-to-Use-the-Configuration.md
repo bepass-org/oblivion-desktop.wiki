@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-### در نسخه ۲.۸ به بعد از Oblivion Desktop امکان پشتیبانی از کانفیگ برای موارد زیر اضافه شده است:
+### در نسخه ۲.۸.۵ به بعد از Oblivion Desktop امکان پشتیبانی از کانفیگ برای موارد زیر اضافه شده است:
 
 1. امکان پشتیبانی از کانفیگ جهت تغییر تنظیمات برنامه
 2. امکان پشتیبانی از کانفیگ جهت افزودن پروفایل
@@ -58,7 +58,7 @@
 
 <div dir="ltr">
 
-### As of version 2.8 and later, Oblivion Desktop introduces support for configuration of the following:
+### As of version 2.8.5 and later, Oblivion Desktop introduces support for configuration of the following:
 
 1. Configuration support for modifying application settings.
 2. Configuration support for adding profiles.
