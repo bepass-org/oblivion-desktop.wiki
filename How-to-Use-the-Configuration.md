@@ -49,7 +49,7 @@
 
 `oblivion://gool@engage.cloudflareclient.com:2408?reserved=1&ip=v6`
 
-`oblivion://cfon@162.159.192.199:2506?location=us&reserved=1&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
+`oblivion://cfon@162.159.192.199:2506?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
 
 `oblivion://cfon@162.159.192.199:2506?location=gb&reserved=1&ip=v4`
 
@@ -107,7 +107,7 @@ This configuration combines the endpoint and the connection method. In addition 
 
 `oblivion://gool@engage.cloudflareclient.com:2408?reserved=1&ip=v6`
 
-`oblivion://cfon@162.159.192.199:2506?location=us&reserved=1&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
+`oblivion://cfon@162.159.192.199:2506?location=us&ip=v4&license=P38pk4R7-o5i60x7b-0r65SDp3`
 
 `oblivion://cfon@162.159.192.199:2506?location=gb&reserved=1&ip=v4`
 
