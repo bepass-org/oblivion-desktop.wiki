@@ -10,9 +10,9 @@
 
 </div>
 
-## Preventing DNS Leaks on macOS
-
 <img width="100%" alt="DNS" src="https://github.com/user-attachments/assets/c12278be-4b0f-4127-803f-33582374d30f" />
+
+## Preventing DNS Leaks on macOS
 
 The **Oblivion Desktop** application uses a helper (integrating Sing-Box) to tunnel the entire system. This helper handles all tasks related to creating the `TUN` interface via the integrated kernel.
 
