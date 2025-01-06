@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-### جلوگیری از نشت DNS در سیستم‌عامل مک
+## جلوگیری از نشت DNS در سیستم‌عامل مک
 
 برنامه **Oblivion Desktop** برای تانل‌کردن کل سیستم از هلپر (که sing-box را در خود ادغام نموده) استفاده کرده و تمامی کارهای ساخت اینترفیس `tun` از سمت هسته مذکور هندل میشود.
 
@@ -10,12 +10,12 @@
 
 </div>
 
-### Preventing DNS Leaks on macOS
+## Preventing DNS Leaks on macOS
 
-<img width="400" alt="DNS" src="https://github.com/user-attachments/assets/c12278be-4b0f-4127-803f-33582374d30f" />
+<img width="100%" alt="DNS" src="https://github.com/user-attachments/assets/c12278be-4b0f-4127-803f-33582374d30f" />
 
 The **Oblivion Desktop** application uses a helper (integrating Sing-Box) to tunnel the entire system. This helper handles all tasks related to creating the `TUN` interface via the integrated kernel.
 
-Starting from version 2.29, Oblivion Desktop has enabled the `strict_route` setting in Sing-Box to prevent unwanted DNS leaks. However, according to Sing-Box documentation, this feature only affects `Windows` and `Linux` operating systems.
+Starting from version 2.29, Oblivion Desktop has enabled the `strict_route` setting in Sing-Box to prevent unwanted DNS leaks. However, according to (Sing-Box documentation)[https://sing-box.sagernet.org/configuration/inbound/tun/#strict_route], this feature only affects `Windows` and `Linux` operating systems.
 
 Until Sing-Box addresses this issue (or a temporary solution is implemented in the helper), `macOS` users must manually adjust their DNS settings as shown in the image to `172.19.0.2` and `1.1.1.1` to mitigate the problem.
