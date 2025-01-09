@@ -43,6 +43,8 @@ Welcome to the oblivion-desktop wiki 🧡
 
 - [Preventing DNS Leaks on macOS | جلوگیری از نشت دی‌ان‌اس در سیستم‌عامل مک](https://github.com/bepass-org/oblivion-desktop/wiki/Preventing-DNS-Leaks-on-macOS)
 
+- [Encountering the Command Failed: tasklist Error | مواجهه با خطای Command Failed: tasklist](https://github.com/bepass-org/oblivion-desktop/wiki/Encountering-the-Command-Failed:-tasklist-Error)
+
  ---
 
 
