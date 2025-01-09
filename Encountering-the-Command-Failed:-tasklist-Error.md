@@ -36,6 +36,8 @@
 راه‌حل دوم: ارتقاء یا نصب مجدد ویندوز
 نصب مجدد یا ارتقاء ویندوز می‌تواند تمامی فایل‌های گم‌شده را بازیابی کند.
 
+راه‌حل سوم: فایل tasklist.exe را از یک ویندوز دیگر کپی نموده و در مسیر مشخص‌شده قرار دهید.
+
 </div>
 
 <hr />
@@ -64,10 +66,11 @@ Some malware may target and delete specific executable files like `tasklist.exe`
 
 ### How to Resolve the Issue:
 
-#### Solution 1: Use the DISM Tool  
+Solution 1: Use the DISM Tool  
 Open Command Prompt with administrator privileges and run the following command to repair system files from valid sources:  
 `DISM /Online /Cleanup-Image /RestoreHealth`
 
-#### Solution 2: Upgrade or Reinstall Windows  
+Solution 2: Upgrade or Reinstall Windows  
 Reinstalling or upgrading Windows can restore all missing files.
 
+Solution 3: Copy the tasklist.exe file from another Windows system and place it in the specified path.
