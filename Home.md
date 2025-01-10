@@ -5,7 +5,7 @@ Welcome to the oblivion-desktop wiki 🧡
 
 | Title | Category |
 |:-------|:------------------------------------------------------------------------|
-| [How to use Routing Rules](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-use-Routing-Rules) / [نحوه استفاده از Routing Rules](https://github.com/bepass-org/oblivion-desktop/wiki/%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-Routing-Rules) | General |
+| [How to use Routing Rules / نحوه استفاده از قوانین مسیریابی](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-use-Routing-Rules) | General |
 | [Fixing Program Usage Issues in Telegram / رفع مشکل استفاده از برنامه در تلگرام](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Program-Usage-Issues-in-Telegram) | SystemProxy |
 | [Fixing Usage Issues in Firefox / رفع مشکل استفاده در مرورگر فایرفاکس](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Usage-Issues-in-Firefox-Browser) | SystemProxy |
 | [How to Use the Configuration / نحوه استفاده از کانفیگ](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Use-the-Configuration) | General |
