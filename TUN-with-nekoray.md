@@ -2,8 +2,6 @@
 
 ## تانل کردن سیستم با نکوری
 
-در حال حاضر برای تانل کردن کل سیستم نیازه که از برنامه های ثالث مثل نکوری استفاده کنید. در ادامه آموزش کوچک از نحوه استفاده از این قابلیت آمده است.
-
 ### 1. دور زدن فرآیند وارپ-پلاس
 - از `تنظیمات` روی `تنظیمات وی‌پی‌ان` کلید کنید
 - داخل مقدار `Bypass Process Name` مقدار `warp-plus` را اضافه کنید
@@ -25,8 +23,6 @@
 <hr />
 
 # TUN with nekoray
-
-for now to leverage tun you need to use third-party software. here is the small tutorial on how to leverage tun feature using nekoray.
 
 ### 1. bypass warp-plus process
 - from `Preferences` click on `Tun Settings`
