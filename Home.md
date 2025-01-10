@@ -34,6 +34,8 @@ Welcome to the oblivion-desktop wiki 🧡
 | [False Antivirus Warning / هشدار اشتباه آنتی ویروس](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert) | Windows |
 | [Preventing DNS Leaks / جلوگیری از نشت دی‌ان‌اس](https://github.com/bepass-org/oblivion-desktop/wiki/Preventing-DNS-Leaks-on-macOS) | macOS |
 
+<hr / >
+
 برخی از موضوعات مشابه به ویکی را اینجا مشاهده کنید: 
 
 https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md#سوالات-متداول
