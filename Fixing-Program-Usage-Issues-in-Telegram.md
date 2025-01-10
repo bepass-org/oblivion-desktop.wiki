@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-## Fixing Program Usage Issues in Telegram
+## رفع مشکل استفاده از برنامه در تلگرام
 
 <h3>روش اول:</h3>
 
