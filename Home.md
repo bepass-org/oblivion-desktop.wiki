@@ -9,7 +9,6 @@ Welcome to the oblivion-desktop wiki 🧡
 | [Fixing Program Usage Issues in Telegram / رفع مشکل استفاده از برنامه در تلگرام](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Program-Usage-Issues-in-Telegram) | SystemProxy |
 | [Fixing Usage Issues in Firefox / رفع مشکل استفاده در مرورگر فایرفاکس](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Usage-Issues-in-Firefox-Browser) | SystemProxy |
 | [How to Use the Configuration / نحوه استفاده از کانفیگ](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Use-the-Configuration) | General |
-| [it connects but stays on getting information / وصل میشه ولی روی دریافت اطلاعات گیر میکنه](https://github.com/bepass-org/oblivion-desktop/issues/269) | General |
 | [Resolving Internet Connection / رفع مشکل اتصال در برخی‌از اینترنت‌ها](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-proxy-connection-issues-on-certain-networks) | General |
 | [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) ([فارسی](https://telegra.ph/EP-Scanner-06-13-2)) | Windows |
 
