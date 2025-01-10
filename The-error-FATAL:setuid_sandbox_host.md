@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-## خطای FATAL:setuid_sandbox_host در ابونتو
+## اجرا نشدن برنامه به‌دلیل خطای FATAL:setuid_sandbox_host در ابونتو
 
 برای اجرای برنامه در لینوکس باید از دستور زیر استفاده کنیم:
 
@@ -13,6 +13,8 @@
 </div>
 
 <hr />
+
+## The program not running due to the "FATAL:setuid_sandbox_host" error on Ubuntu
 
 To run the program on Linux, we need to use the following command:
 
