@@ -17,12 +17,13 @@
 
 Follow these steps:
 
-1.Go to the program menu and open the Settings section
+1. Go to the program menu and open the Settings section
 2. In the search box, type Network Settings
 3. In the results, click on the Settings button
 4. Check the option Use System Proxy Settings at the top of the form
 5. Ensure the option Proxy DNS when using SOCKS v5 at the bottom of the page is also checked
 6. Save the changes
 
+<hr />
 
 https://shorturl.at/VWptx
