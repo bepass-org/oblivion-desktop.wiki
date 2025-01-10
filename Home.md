@@ -9,6 +9,7 @@ Welcome to the oblivion-desktop wiki 🧡
 | [How to use Routing Rules / نحوه استفاده از قوانین مسیریابی](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-use-Routing-Rules) | General |
 | [How to Use the Configuration / نحوه استفاده از کانفیگ](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Use-the-Configuration) | General |
 | [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) ([فارسی](https://telegra.ph/EP-Scanner-06-13-2)) | Windows |
+| [The warp-plus file is not found / بسته وارپ‌پلاس وجود ندارد](https://github.com/bepass-org/oblivion-desktop/wiki/The-warp-plus-file-is-not-found) | Windows |
 
 <hr / >
 
@@ -25,7 +26,6 @@ Welcome to the oblivion-desktop wiki 🧡
 | [The system proxy does not work properly / سیستم پروکسی به درستی کار نمی‌کند](https://github.com/bepass-org/oblivion-desktop/wiki/The-system-proxy--on-Linux-(KDE)-does-not-work-properly) | Linux |
 | [An attempt was made to access a socket in a way forbidden by its access permissions](https://github.com/bepass-org/oblivion-desktop/wiki/An-attempt-was-made-to-access-a-socket-in-a-way-forbidden-by-its-access-permissions) | Windows |
 | [The error FATAL:setuid_sandbox_host / مشکل اجرا نشدن برنامه](https://github.com/bepass-org/oblivion-desktop/wiki/The-error-FATAL:setuid_sandbox_host) | Linux |
-| [The warp-plus file is not found / بسته وارپ‌پلاس وجود ندارد](https://github.com/bepass-org/oblivion-desktop/wiki/The-warp-plus-file-is-not-found) | Windows |
 
 <hr / >
 
