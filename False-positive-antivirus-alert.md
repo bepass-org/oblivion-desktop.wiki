@@ -1,5 +1,7 @@
 <div dir="rtl">
 
+## هشدار اشتباه آنتی‌ویروس
+
 متاسفانه به‌تازگی Microsoft Windows Defender برای استفاده از برنامه Oblivion Desktop اقدام به نمایش پیام هشدار Potentially unwanted app found کرده، که باعث نگرانی کاربران در استفاده از برنامه میشه.
 
 در همین‌رابطه ذکر چند نکته ضروری هست:
@@ -20,6 +22,8 @@ https://github.com/bepass-org/oblivion-desktop/issues/495
 </div>
 
 <hr />
+
+## False positive antivirus detection
 
 Unfortunately, Microsoft Windows Defender has recently started displaying a "Potentially unwanted app found" warning when using the Oblivion Desktop app, which has caused concern among users.
 
