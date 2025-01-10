@@ -1,8 +1,16 @@
 
-
 Welcome to the oblivion-desktop wiki 🧡
 
 ## Table of Content
+
+| Title | Category |
+|:-------|:------------------------------------------------------------------------|
+| How to use Routing Rules / چگونه از قوانین مسیریابی استفاده کنیم  | Settings |
+| رفع مشکل استفاده از برنامه در تلگرام  | SystemProxy |
+| رفع مشکل استفاده از برنامه در مرورگر فایرفاکس  | SystemProxy |
+| How to Use the Configuration / نحوه استفاده از کانفیگ  | General |
+| “Oblivion Desktop” is damaged and can’t be opened | macOS |
+| Windows 7 and 8 Or Entry Point Not Found | Windows |
 
 
 ### Guides / راهنمایی‌ها
