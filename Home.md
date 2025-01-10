@@ -27,7 +27,7 @@ Welcome to the oblivion-desktop wiki 🧡
 
 <hr / >
 
-## Security matters
+## Security considerations
 
 | Title | Category |
 |:-------|:------------------------------------------------------------------------|
