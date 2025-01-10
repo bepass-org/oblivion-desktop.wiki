@@ -5,6 +5,7 @@ Welcome to the oblivion-desktop wiki 🧡
 
 | Title | Category |
 |:-------|:------------------------------------------------------------------------|
+| [Resolving Internet Connection / رفع مشکل اتصال در برخی‌از اینترنت‌ها](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-proxy-connection-issues-on-certain-networks) | General |
 | [How to use Routing Rules / نحوه استفاده از قوانین مسیریابی](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-use-Routing-Rules) | General |
 | [How to Use the Configuration / نحوه استفاده از کانفیگ](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Use-the-Configuration) | General |
 | [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) ([فارسی](https://telegra.ph/EP-Scanner-06-13-2)) | Windows |
@@ -17,7 +18,6 @@ Welcome to the oblivion-desktop wiki 🧡
 |:-------|:------------------------------------------------------------------------|
 | [Fixing Program Usage Issues in Telegram / رفع مشکل استفاده از برنامه در تلگرام](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Program-Usage-Issues-in-Telegram) | SystemProxy |
 | [Fixing Usage Issues in Firefox / رفع مشکل استفاده در مرورگر فایرفاکس](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Usage-Issues-in-Firefox-Browser) | SystemProxy |
-| [Resolving Internet Connection / رفع مشکل اتصال در برخی‌از اینترنت‌ها](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-proxy-connection-issues-on-certain-networks) | General |
 | [Encountering the Command Failed: tasklist Error / مواجهه با خطای تسک‌لیست](https://github.com/bepass-org/oblivion-desktop/wiki/Encountering-the-Command-Failed:-tasklist-Error) | macOS |
 | [“Oblivion Desktop” is damaged and can’t be opened](https://github.com/bepass-org/oblivion-desktop/wiki/Oblivion-Desktop-is-damaged-and-can%E2%80%99t-be-opened) | macOS |
 | [Windows 7 and 8 Or Entry Point Not Found](https://github.com/bepass-org/oblivion-desktop/issues/76) | Windows |
