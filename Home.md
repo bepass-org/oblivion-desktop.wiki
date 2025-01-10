@@ -11,7 +11,7 @@ Welcome to the oblivion-desktop wiki 🧡
 | [How to Use the Configuration / نحوه استفاده از کانفیگ](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Use-the-Configuration) | General |
 | [it connects but stays on getting information / وصل میشه ولی روی دریافت اطلاعات گیر میکنه](https://github.com/bepass-org/oblivion-desktop/issues/269) | General |
 | [Resolving Internet Connection / رفع مشکل اتصال در برخی‌از اینترنت‌ها](https://github.com/bepass-org/oblivion-desktop/issues/280#issuecomment-2146222913) | General |
-| [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) | Windows |
+| [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) ([فارسی](https://telegra.ph/EP-Scanner-06-13-2)) | Windows |
 
 <hr / >
 
