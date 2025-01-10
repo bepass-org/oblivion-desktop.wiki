@@ -6,7 +6,7 @@
 
 `oblivion-desktop --no-sandbox`
 
-اگر نخوایم هر سری از ترمینال همراه با فلگ `--no-sandbox` برنامه رو اجرا کنیم، باید به فایل `.desktop` فلگ رو اضافه کنیم. یعنی در مسیر `/usr/share/applications` مقدار `Exec` رو در فایل `oblivion-desktop.desktop` ویرایش کرده و در نهایت یکبار لاگ‌اوت کنیم:
+اگر قصد نداشته باشیم که هر مرتبه از ترمینال همراه با فلگ `--no-sandbox` برنامه را اجرا کنیم، باید به فایل `.desktop` فلگ را اضافه کنیم. یعنی در مسیر `/usr/share/applications` مقدار `Exec` را در فایل `oblivion-desktop.desktop` ویرایش کرده و در نهایت یکبار لاگ‌اوت نماییم:
 
 `Exec=/opt/oblivion-desktop/oblivion-desktop --no-sandbox %U`
 
