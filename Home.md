@@ -7,10 +7,6 @@ Welcome to the oblivion-desktop wiki 🧡
 
 ### Guides / راهنمایی‌ها
 
-- [How to use TUN mode by V2rayN](https://github-com.translate.goog/bepass-org/oblivion-desktop/wiki/%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AD%D8%A7%D9%84%D8%AA-TUN-%D8%AA%D9%88%D8%B3%D8%B7-V2rayN?_x_tr_sl=auto&_x_tr_tl=fa&_x_tr_hl=en&_x_tr_pto=wapp) / <div dir="auto">[نحوه استفاده از حالت TUN توسط V2rayN](https://github.com/bepass-org/oblivion-desktop/wiki/%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AD%D8%A7%D9%84%D8%AA-TUN-%D8%AA%D9%88%D8%B3%D8%B7-V2rayN)</div>
-
-- [TUN with nekoray](https://github.com/bepass-org/oblivion-desktop/wiki/TUN-with-nekoray) / [تانل کردن سیستم با نکوری](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%AA%D8%A7%D9%86%D9%84-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%A8%D8%A7-%D9%86%DA%A9%D9%88%D8%B1%DB%8C)
-
 - [How to use Routing Rules](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-use-Routing-Rules) / [نحوه استفاده از Routing Rules](https://github.com/bepass-org/oblivion-desktop/wiki/%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-Routing-Rules)
 
 - [رفع مشکل استفاده از برنامه در تلگرام](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B1%D9%81%D8%B9-%D9%85%D8%B4%DA%A9%D9%84-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D8%B1-%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85)
