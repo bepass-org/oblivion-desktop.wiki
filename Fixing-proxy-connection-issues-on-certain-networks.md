@@ -22,7 +22,7 @@ If you are unable to connect via Oblivion Desktop, follow the steps below:
 1. Check your internet connection status  
 2. Try connecting with the default endpoint and disable the "Reserved" option  
 3. Try connecting with the default endpoint and enable the "Reserved" option  
-4. Test other connection methods (Warp / Goal / Psiphon)  
+4. Test other connection methods (Warp / Gool / Psiphon)  
 5. Use multiple custom endpoints randomly  
 6. Use third-party scanners to find a suitable endpoint  
 
