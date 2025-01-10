@@ -7,6 +7,9 @@
 
 ‍‍`rm ~/.config/kioslaverc`
 
+> [!Tip]
+> در رابطه با لینوکس، از نسخه ۲ به بعد از برنامه می‌توانید از روش اتصال تانل به‌جای سیستم‌پروکسی استفاده نمایید
+
 <hr />
 
 It is possible that your previous proxy settings interfered with the program. Run the following command and try again:
@@ -14,4 +17,4 @@ It is possible that your previous proxy settings interfered with the program. Ru
 `rm ~/.config/kioslaverc‍`
 
 > [!Tip]
-> Regarding Linux, starting from version 2 of the program, you can use the Tun connection method instead of systemProxy.
+> Regarding Linux, starting from version 2 of the program, you can use the Tun connection method instead of systemProxy
