@@ -1,0 +1,29 @@
+<div dir="dir">
+
+## رفع مشکل اتصال در برخی‌از اینترنت‌ها
+
+اگر از طریق Oblivion Desktop موفق به اتصال نشده‌اید، موارد زیر را بررسی نمایید:
+
+1. بررسی وضعیت اینترنت
+2. اتصال با اندپوینت پیشفرض و خاموش‌کردن گزینه Reserved
+3. اتصال با اندپوینت پیشفرض و فعال‌کردن گزینه Reserved
+4. تست کردن متدهای دیگر برای اتصال (وارپ / گول / سایفون)
+5. استفاده چندین نمونه از اندپوینت‌های سفارشی به‌صورت رندوم
+6. استفاده از اسکنرهای جانبی برای یافتن اندپوینت مناسب
+
+اگر با مراحل ذکر شده نتیجه نگرفتید، ممکن است وارپ بر روی اینترنت شما محدود شده باشد. در این‌شرایط باید منتظر بروزرسانی بعدی warp-plus بمانید.
+
+</div>
+
+<hr />
+
+If you are unable to connect via Oblivion Desktop, follow the steps below:
+
+1. Check your internet connection status  
+2. Try connecting with the default endpoint and disable the "Reserved" option  
+3. Try connecting with the default endpoint and enable the "Reserved" option  
+4. Test other connection methods (Warp / Goal / Psiphon)  
+5. Use multiple custom endpoints randomly  
+6. Use third-party scanners to find a suitable endpoint  
+
+If the above steps don't resolve the issue, Warp might be restricted on your network. In this case, you will need to wait for the next Warp-Plus update.
