@@ -24,10 +24,15 @@ Welcome to the oblivion-desktop wiki 🧡
 | [LaunchProcess: failed to execvp](https://github.com/bepass-org/oblivion-desktop/wiki/LaunchProcess:-failed-to-execvp(Ubuntu-24.04)) | Linux |
 | [The system proxy does not work properly / سیستم پروکسی به درستی کار نمی‌کند](https://github.com/bepass-org/oblivion-desktop/wiki/The-system-proxy--on-Linux-(KDE)-does-not-work-properly) | Linux |
 | [An attempt was made to access a socket in a way forbidden by its access permissions](https://github.com/bepass-org/oblivion-desktop/wiki/An-attempt-was-made-to-access-a-socket-in-a-way-forbidden-by-its-access-permissions) | Windows |
-| [False Antivirus Warning / هشدار اشتباه آنتی ویروس](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert) | Windows |
-| [Preventing DNS Leaks / جلوگیری از نشت دی‌ان‌اس](https://github.com/bepass-org/oblivion-desktop/wiki/Preventing-DNS-Leaks-on-macOS) | macOS |
 
 <hr / >
+
+## Security matters
+
+| Title | Category |
+|:-------|:------------------------------------------------------------------------|
+| [False Antivirus Warning / هشدار اشتباه آنتی ویروس](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert) | Windows |
+| [Preventing DNS Leaks / جلوگیری از نشت دی‌ان‌اس](https://github.com/bepass-org/oblivion-desktop/wiki/Preventing-DNS-Leaks-on-macOS) | macOS |
 
 برخی از موضوعات مشابه به ویکی را اینجا مشاهده کنید: 
 
