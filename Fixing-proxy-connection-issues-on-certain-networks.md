@@ -11,7 +11,7 @@
 5. استفاده چندین نمونه از اندپوینت‌های سفارشی به‌صورت رندوم
 6. استفاده از اسکنرهای جانبی برای یافتن اندپوینت مناسب
 
-اگر با مراحل ذکر شده نتیجه نگرفتید، ممکن است وارپ بر روی اینترنت شما محدود شده باشد. در این‌شرایط باید منتظر بروزرسانی بعدی warp-plus بمانید.
+اگر با مراحل ذکر شده نتیجه نگرفتید، ممکن است وارپ بر روی اینترنت شما محدود شده باشد. در این‌شرایط باید منتظر بروزرسانی بعدی [Warp-Plus](https://github.com/bepass-org/warp-plus) بمانید.
 
 </div>
 
@@ -26,4 +26,4 @@ If you are unable to connect via Oblivion Desktop, follow the steps below:
 5. Use multiple custom endpoints randomly  
 6. Use third-party scanners to find a suitable endpoint  
 
-If the above steps don't resolve the issue, Warp might be restricted on your network. In this case, you will need to wait for the next Warp-Plus update.
+If the above steps don't resolve the issue, Warp might be restricted on your network. In this case, you will need to wait for the next [Warp-Plus](https://github.com/bepass-org/warp-plus) update.
