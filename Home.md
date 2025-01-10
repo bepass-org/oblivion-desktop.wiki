@@ -17,14 +17,14 @@ Welcome to the oblivion-desktop wiki 🧡
 
 | Title | Category |
 |:-------|:------------------------------------------------------------------------|
-| [Encountering the Command Failed: tasklist Error | مواجهه با خطای Command Failed: tasklist](https://github.com/bepass-org/oblivion-desktop/wiki/Encountering-the-Command-Failed:-tasklist-Error) | macOS |
+| [Encountering the Command Failed: tasklist Error / مواجهه با خطای Command Failed: tasklist](https://github.com/bepass-org/oblivion-desktop/wiki/Encountering-the-Command-Failed:-tasklist-Error) | macOS |
 | [“Oblivion Desktop” is damaged and can’t be opened](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B1%D9%81%D8%B9-%D8%AE%D8%B7%D8%A7%DB%8C-%E2%80%9COblivion-Desktop%E2%80%9D-is-damaged-and-can%E2%80%99t-be-opened) | macOS |
 | [Windows 7 and 8 Or Entry Point Not Found](https://github.com/bepass-org/oblivion-desktop/issues/76) | Windows |
 | [LaunchProcess: failed to execvp](https://github.com/bepass-org/oblivion-desktop/wiki/LaunchProcess:-failed-to-execvp(Ubuntu-24.04)) | Linux |
 | [The system proxy does not work properly](https://github.com/bepass-org/oblivion-desktop/wiki/The-system-proxy--on-Linux-(KDE)-does-not-work-properly) / [سیستم پروکسی به درستی کار نمی‌کند](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%BE%D8%B1%D9%88%DA%A9%D8%B3%DB%8C-%D8%B1%D9%88%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3(%DA%A9%DB%8C%E2%80%8C%D8%AF%DB%8C%E2%80%8C%D8%A7%DB%8C)-%D8%A8%D9%87-%D8%AF%D8%B1%D8%B3%D8%AA%DB%8C-%DA%A9%D8%A7%D8%B1-%D9%86%D9%85%DB%8C%E2%80%8C%DA%A9%D9%86%D8%AF) | Linux |
 | [An attempt was made to access a socket in a way forbidden by its access permissions](https://github.com/bepass-org/oblivion-desktop/wiki/An-attempt-was-made-to-access-a-socket-in-a-way-forbidden-by-its-access-permissions.) | Windows |
-| [False Antivirus Warning | هشدار اشتباه آنتی ویروس](https://github.com/bepass-org/oblivion-desktop/wiki/False-Antivirus-Warning-%7C-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D8%A2%D9%86%D8%AA%DB%8C-%D9%88%DB%8C%D8%B1%D9%88%D8%B3) | Windows |
-| [Preventing DNS Leaks on macOS | جلوگیری از نشت دی‌ان‌اس در سیستم‌عامل مک](https://github.com/bepass-org/oblivion-desktop/wiki/Preventing-DNS-Leaks-on-macOS) | macOS |
+| [False Antivirus Warning /| هشدار اشتباه آنتی ویروس](https://github.com/bepass-org/oblivion-desktop/wiki/False-Antivirus-Warning-%7C-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D8%A2%D9%86%D8%AA%DB%8C-%D9%88%DB%8C%D8%B1%D9%88%D8%B3) | Windows |
+| [Preventing DNS Leaks on macOS / جلوگیری از نشت دی‌ان‌اس در سیستم‌عامل مک](https://github.com/bepass-org/oblivion-desktop/wiki/Preventing-DNS-Leaks-on-macOS) | macOS |
 
 
 برخی از موضوعات مشابه مربوط به ویکی رو اینجا مشاهده کنید: 
