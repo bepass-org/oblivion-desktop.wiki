@@ -9,14 +9,17 @@ Welcome to the oblivion-desktop wiki 🧡
 | رفع مشکل استفاده از برنامه در تلگرام  | SystemProxy |
 | رفع مشکل استفاده از برنامه در مرورگر فایرفاکس  | SystemProxy |
 | How to Use the Configuration / نحوه استفاده از کانفیگ  | General |
+| [it connects but stays on getting information / وصل میشه ولی روی دریافت اطلاعات گیر میکنه](https://github.com/bepass-org/oblivion-desktop/issues/269) | General |
+| [Resolving Internet Connection / رفع مشکل اتصال در برخی‌از اینترنت‌ها](https://github.com/bepass-org/oblivion-desktop/issues/280#issuecomment-2146222913) | General |
 
 ## Issues / مشکلات
 
 | Title | Category |
 |:-------|:------------------------------------------------------------------------|
-| “Oblivion Desktop” is damaged and can’t be opened | macOS |
-| Windows 7 and 8 Or Entry Point Not Found | Windows |
-
+| [“Oblivion Desktop” is damaged and can’t be opened](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B1%D9%81%D8%B9-%D8%AE%D8%B7%D8%A7%DB%8C-%E2%80%9COblivion-Desktop%E2%80%9D-is-damaged-and-can%E2%80%99t-be-opened) | macOS |
+| [Windows 7 and 8 Or Entry Point Not Found](https://github.com/bepass-org/oblivion-desktop/issues/76) | Windows |
+| [LaunchProcess: failed to execvp](https://github.com/bepass-org/oblivion-desktop/wiki/LaunchProcess:-failed-to-execvp(Ubuntu-24.04)) | Linux |
+| [The system proxy does not work properly](https://github.com/bepass-org/oblivion-desktop/wiki/The-system-proxy--on-Linux-(KDE)-does-not-work-properly) / [سیستم پروکسی به درستی کار نمی‌کند](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%BE%D8%B1%D9%88%DA%A9%D8%B3%DB%8C-%D8%B1%D9%88%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3(%DA%A9%DB%8C%E2%80%8C%D8%AF%DB%8C%E2%80%8C%D8%A7%DB%8C)-%D8%A8%D9%87-%D8%AF%D8%B1%D8%B3%D8%AA%DB%8C-%DA%A9%D8%A7%D8%B1-%D9%86%D9%85%DB%8C%E2%80%8C%DA%A9%D9%86%D8%AF) | Linux |
 
 ### Guides / راهنمایی‌ها
 
@@ -29,19 +32,13 @@ Welcome to the oblivion-desktop wiki 🧡
 - [How to Use the Configuration / نحوه استفاده از کانفیگ](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Use-the-Configuration)
 
 
+
+
 ### Issues / مشکلات
-
-- [“Oblivion Desktop” is damaged and can’t be opened](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B1%D9%81%D8%B9-%D8%AE%D8%B7%D8%A7%DB%8C-%E2%80%9COblivion-Desktop%E2%80%9D-is-damaged-and-can%E2%80%99t-be-opened)
-
-- [LaunchProcess: failed to execvp](https://github.com/bepass-org/oblivion-desktop/wiki/LaunchProcess:-failed-to-execvp(Ubuntu-24.04))
 
 - [An attempt was made to access a socket in a way forbidden by its access permissions.](https://github.com/bepass-org/oblivion-desktop/wiki/An-attempt-was-made-to-access-a-socket-in-a-way-forbidden-by-its-access-permissions.)
 
-- [Windows 7 and 8 Or Entry Point Not Found](https://github.com/bepass-org/oblivion-desktop/issues/76)
 
-- [it connects but stays on getting information / وصل میشه ولی روی دریافت اطلاعات گیر میکنه](https://github.com/bepass-org/oblivion-desktop/issues/269)
-
-- [Resolving Internet Connection / رفع مشکل اتصال در برخی‌از اینترنت‌ها](https://github.com/bepass-org/oblivion-desktop/issues/280#issuecomment-2146222913)
 
 - [The system proxy on Linux (KDE) does not work properly](https://github.com/bepass-org/oblivion-desktop/wiki/The-system-proxy--on-Linux-(KDE)-does-not-work-properly) / [سیستم پروکسی روی لینوکس(کی‌دی‌ای) به درستی کار نمی‌کند](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%BE%D8%B1%D9%88%DA%A9%D8%B3%DB%8C-%D8%B1%D9%88%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3(%DA%A9%DB%8C%E2%80%8C%D8%AF%DB%8C%E2%80%8C%D8%A7%DB%8C)-%D8%A8%D9%87-%D8%AF%D8%B1%D8%B3%D8%AA%DB%8C-%DA%A9%D8%A7%D8%B1-%D9%86%D9%85%DB%8C%E2%80%8C%DA%A9%D9%86%D8%AF)
 - [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17)
