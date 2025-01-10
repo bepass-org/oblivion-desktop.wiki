@@ -19,7 +19,7 @@ Welcome to the oblivion-desktop wiki 🧡
 
 | Title | Category |
 |:-------|:------------------------------------------------------------------------|
-| [Encountering the Command Failed: tasklist Error / مواجهه با خطای Command Failed: tasklist](https://github.com/bepass-org/oblivion-desktop/wiki/Encountering-the-Command-Failed:-tasklist-Error) | macOS |
+| [Encountering the Command Failed: tasklist Error / مواجهه با خطای تسک‌لیست](https://github.com/bepass-org/oblivion-desktop/wiki/Encountering-the-Command-Failed:-tasklist-Error) | macOS |
 | [“Oblivion Desktop” is damaged and can’t be opened](https://github.com/bepass-org/oblivion-desktop/wiki/%D8%B1%D9%81%D8%B9-%D8%AE%D8%B7%D8%A7%DB%8C-%E2%80%9COblivion-Desktop%E2%80%9D-is-damaged-and-can%E2%80%99t-be-opened) | macOS |
 | [Windows 7 and 8 Or Entry Point Not Found](https://github.com/bepass-org/oblivion-desktop/issues/76) | Windows |
 | [LaunchProcess: failed to execvp](https://github.com/bepass-org/oblivion-desktop/wiki/LaunchProcess:-failed-to-execvp(Ubuntu-24.04)) | Linux |
