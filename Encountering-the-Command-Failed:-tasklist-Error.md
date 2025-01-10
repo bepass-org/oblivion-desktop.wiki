@@ -28,15 +28,27 @@
 
 ### چگونه مشکل را حل کنید:
 
-راه‌حل اول: استفاده از ابزار DISM
+راه‌حل اول: 
+
+1. روی آیکون My Computer راست‌کلیک کنید
+2. تب Advanced را انتخاب کنید
+3. روی گزینه Environment Variables کلیک کنید
+4. در بخش "System Variables"، گزینه Path را پیدا کرده و روی EDIT کلیک کنید
+5. مقدار ‍`C:\Windows\System32;` را به Path اضافه کنید
+6. مطمئن شوید که از علامت نقطه‌ویرگول (;) استفاده کرده‌اید
+7. روی Ok کلیک کنید
+8. سیستم را ری‌استارت کنید
+
+
+راه‌حل دوم: استفاده از ابزار DISM
 ابتدا Command Prompt را با دسترسی ادمین باز نموده و سپس دستور زیر را اجرا کنید، تا فایل‌های سیستمی را از منابع معتبر بازسازی کند:
 
 `DISM /Online /Cleanup-Image /RestoreHealth`
 
-راه‌حل دوم: ارتقاء یا نصب مجدد ویندوز
+راه‌حل سوم: ارتقاء یا نصب مجدد ویندوز
 نصب مجدد یا ارتقاء ویندوز می‌تواند تمامی فایل‌های گم‌شده را بازیابی کند.
 
-راه‌حل سوم: فایل tasklist.exe را از یک ویندوز دیگر کپی نموده و در مسیر مشخص‌شده قرار دهید.
+راه‌حل چهارم: فایل tasklist.exe را از یک ویندوز دیگر کپی نموده و در مسیر مشخص‌شده قرار دهید.
 
 </div>
 
@@ -66,11 +78,21 @@ Some malware may target and delete specific executable files like `tasklist.exe`
 
 ### How to Resolve the Issue:
 
-Solution 1: Use the DISM Tool  
+Solution 1: 
+1. Right-Click on My Computer icon
+2. Select the Advanced tab
+3. Click on Environment Variables
+4. Under "System Variables" locate Path and choose 'EDIT'
+5. Add `C:\Windows\System32;` in the Path value
+6. Verify that you used a semi-colon
+7. Click 'Ok'
+8. Restart the machine
+
+Solution 2: Use the DISM Tool  
 Open Command Prompt with administrator privileges and run the following command to repair system files from valid sources:  
 `DISM /Online /Cleanup-Image /RestoreHealth`
 
-Solution 2: Upgrade or Reinstall Windows  
+Solution 3: Upgrade or Reinstall Windows  
 Reinstalling or upgrading Windows can restore all missing files.
 
-Solution 3: Copy the tasklist.exe file from another Windows system and place it in the specified path.
+Solution 4: Copy the tasklist.exe file from another Windows system and place it in the specified path.
