@@ -10,6 +10,7 @@ Welcome to the oblivion-desktop wiki 🧡
 | [How to Use the Configuration / نحوه استفاده از کانفیگ](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Use-the-Configuration) | General |
 | [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) ([فارسی](https://telegra.ph/EP-Scanner-06-13-2)) | Windows |
 | [The warp-plus file is not found / بسته وارپ‌پلاس وجود ندارد](https://github.com/bepass-org/oblivion-desktop/wiki/The-warp-plus-file-is-not-found) | Windows |
+| [Slow Connection with the Default Endpoint / کندی اتصال با اندپوینت پیشفرض](https://github.com/bepass-org/oblivion-desktop/wiki/Slow-Connection-with-the-Default-Endpoint) | General |
 
 <hr / >
 
