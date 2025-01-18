@@ -11,6 +11,7 @@ Welcome to the oblivion-desktop wiki 🧡
 | [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) ([فارسی](https://telegra.ph/EP-Scanner-06-13-2)) | Windows |
 | [The warp-plus file is not found / بسته وارپ‌پلاس وجود ندارد](https://github.com/bepass-org/oblivion-desktop/wiki/The-warp-plus-file-is-not-found) | Windows |
 | [Slow Connection with the Default Endpoint / کندی اتصال با اندپوینت پیشفرض](https://github.com/bepass-org/oblivion-desktop/wiki/Slow-Connection-with-the-Default-Endpoint) | General |
+| [Displaying the current country's IP in the Warp method / نمایش آی‌پی کشور جاری در متد وارپ](https://github.com/bepass-org/oblivion-desktop/wiki/Displaying-the-current-country's-IP-in-the-Warp-method) | General |
 
 <hr / >
 
