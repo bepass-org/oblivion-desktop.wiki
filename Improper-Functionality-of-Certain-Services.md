@@ -6,7 +6,7 @@
 
 راه‌حل‌های پیشنهادی:
 
-- امتحان‌کردن با اندپوینت‌های مختلف
+- امتحان‌کردن با [اندپوینت‌های مختلف](https://ircfspace.github.io/endpoint)
 - امتحان‌کردن روش‌های مختلف اتصال (مانند گول، یا لوکیشن‌های دیگر سایفون)
 - پیکربندی سیستم با متد TUN
 
@@ -21,16 +21,9 @@ After successfully connecting to the Oblivion app or Oblivion Desktop, some serv
 
 Suggested Solutions:
 
-- Try connecting with different endpoints.
-- Experiment with various connection methods (e.g., Google or other Psiphon locations).
+- Try connecting with [different endpoints](https://ircfspace.github.io/endpoint).
+- Experiment with various connection methods (e.g., Gool or other Psiphon locations).
 - Configure your system using the TUN method.
 
 
 If these methods do not resolve the issue, the Warp service may be blocked or restricted for the specific service you are trying to access.
-
-
-
-
-
-
-
