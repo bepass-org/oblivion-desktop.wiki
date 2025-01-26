@@ -13,6 +13,7 @@ Welcome to the oblivion-desktop wiki 🧡
 | [Slow Connection with the Default Endpoint / کندی اتصال با اندپوینت پیشفرض](https://github.com/bepass-org/oblivion-desktop/wiki/Slow-Connection-with-the-Default-Endpoint) | General |
 | [Displaying the current country's IP in the Warp method / نمایش آی‌پی کشور جاری در متد وارپ](https://github.com/bepass-org/oblivion-desktop/wiki/Displaying-the-current-country's-IP-in-the-Warp-method) | General |
 | [Fixing Connection Issues in Tun Mode / رفع مشکل اتصال در حالت تانل](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Connection-Issues-in-Tun-Mode) | Windows |
+| [Improper Functionality of Certain Services / کارکرد نادرست برخی‌از سرویس‌ها](https://github.com/bepass-org/oblivion-desktop/wiki/Improper-Functionality-of-Certain-Services) | General |
 
 <hr / >
 
