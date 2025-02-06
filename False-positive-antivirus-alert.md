@@ -17,7 +17,8 @@
 ارادتمند
 
 راهنمای مرتبط‌: 
-https://github.com/bepass-org/oblivion-desktop/issues/495
+* https://github.com/bepass-org/oblivion-desktop/issues/495
+* https://www.youtube.com/watch?v=x77KVsQBnYU&t=40s
 
 </div>
 
