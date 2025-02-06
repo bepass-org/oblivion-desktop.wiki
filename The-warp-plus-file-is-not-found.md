@@ -11,10 +11,9 @@
 4. اگر مشکل پابرجا بود، مجددا برنامه را نصب نمایید
 
 
-ویدئوی مرتبط: 
-
-https://youtu.be/x77KVsQBnYU?t=40
 </div>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/x77KVsQBnYU?si=eiZMkxCyLAH6k07s&amp;start=40" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <hr />
 
