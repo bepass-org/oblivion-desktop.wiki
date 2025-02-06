@@ -10,6 +10,10 @@
 3. برنامه را در [لیست سفید آنتی‌ویروس](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert) قرار دهید
 4. اگر مشکل پابرجا بود، مجددا برنامه را نصب نمایید
 
+
+ویدئوی مرتبط: 
+
+https://youtu.be/x77KVsQBnYU?t=40
 </div>
 
 <hr />
