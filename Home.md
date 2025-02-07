@@ -42,6 +42,14 @@ Welcome to the oblivion-desktop wiki 🧡
 
 <hr / >
 
+## Others / موارد دیگر
+
+| Title | Category |
+|:-------|:------------------------------------------------------------------------|
+| [Ports Used by the Application / پورت‌های مورد استفاده توسط برنامه](https://github.com/bepass-org/oblivion-desktop/wiki/Ports-Used-by-the-Application) | General |
+
+<hr / >
+
 برخی از موضوعات مشابه به ویکی را اینجا مشاهده کنید: 
 
 https://github.com/bepass-org/oblivion-desktop/blob/main/FAQ.md#سوالات-متداول
