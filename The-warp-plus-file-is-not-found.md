@@ -11,6 +11,7 @@
 
 
 <div dir="rtl">
+
 مراحل زیر را دنبال کنید:
 1. از آخرین نسخه از [Oblivion Desktop](https://github.com/bepass-org/oblivion-desktop/releases) استفاده کنید
 2. برنامه را یکبار به‌طور کامل بسته و مجدد باز نمایید
