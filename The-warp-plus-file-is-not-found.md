@@ -4,6 +4,13 @@
 
 نمایش خطای warp-plus در بیشتر مواقع به [هشدار اشتباه آنتی‌ویروس‌ها](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert) مرتبط است.
 
+</div>
+
+> [!Tip]
+> از نسخه ۲.۶۱ به بعد نیاز به انجام کار خاصی نبوده و درصورت اعطای دسترسی، وارپ پلاس به‌طور خودکار در لیست استثناهای ویندوز دیفندر یا بیت‌دیفندر قرار می‌گیرد
+
+
+<div dir="rtl">
 مراحل زیر را دنبال کنید:
 1. از آخرین نسخه از [Oblivion Desktop](https://github.com/bepass-org/oblivion-desktop/releases) استفاده کنید
 2. برنامه را یکبار به‌طور کامل بسته و مجدد باز نمایید
@@ -20,6 +27,9 @@ https://youtube.com/watch?v=x77KVsQBnYU&t=40s
 ## The warp-plus file is not located alongside the application package!
 
 The warp-plus error is often related to [false-positive antivirus warnings](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert).
+
+> [!Tip]
+> From version 2.61 onward, no special action is required. If access is granted, Warp Plus will automatically be added to the exception list of Windows Defender or Bitdefender
 
 Follow these steps:
 1. Use the latest version of [Oblivion Desktop](https://github.com/bepass-org/oblivion-desktop/releases)
