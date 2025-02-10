@@ -15,7 +15,7 @@
 مراحل زیر را دنبال کنید:
 1. از آخرین نسخه از [Oblivion Desktop](https://github.com/bepass-org/oblivion-desktop/releases) استفاده کنید
 2. برنامه را یکبار به‌طور کامل بسته و مجدد باز نمایید
-3. برنامه را در [لیست سفید آنتی‌ویروس](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert) قرار دهید
+3. فایل Warp-plus را در [لیست سفید آنتی‌ویروس](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert) قرار دهید
 4. اگر مشکل پابرجا بود، مجددا برنامه را نصب نمایید
 
 
@@ -36,5 +36,5 @@ The warp-plus error is often related to [false-positive antivirus warnings](http
 Follow these steps:
 1. Use the latest version of [Oblivion Desktop](https://github.com/bepass-org/oblivion-desktop/releases)
 2. Close the application completely and restart it
-3. Add the application to the [antivirus whitelist](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert)
+3. Add the warp-plus to the [antivirus whitelist](https://github.com/bepass-org/oblivion-desktop/wiki/False-positive-antivirus-alert)
 4. If the issue persists, reinstall the application
