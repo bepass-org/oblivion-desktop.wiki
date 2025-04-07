@@ -7,6 +7,7 @@ Welcome to the oblivion-desktop wiki 🧡
 |:-------|:------------------------------------------------------------------------|
 | [Resolving Internet Connection / رفع مشکل اتصال در برخی‌از اینترنت‌ها](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-proxy-connection-issues-on-certain-networks) | General |
 | [How to use Routing Rules / نحوه استفاده از قوانین مسیریابی](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-use-Routing-Rules) | General |
+| [Excluding a Domain from the Blacklist of Domain Extensions / استثناء کردن یک دامین از بین پسوند دامین‌های لیست سیاه](https://github.com/bepass-org/oblivion-desktop/wiki/Excluding-a-Domain-from-the-Blacklist-of-Domain-Extensions) | General |
 | [How to Use the Configuration / نحوه استفاده از کانفیگ](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Use-the-Configuration) | General |
 | [Finding the Right Endpoint Using EP-Scanner](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) ([فارسی](https://telegra.ph/EP-Scanner-06-13-2)) | Windows |
 | [The warp-plus file is not found / بسته وارپ‌پلاس وجود ندارد](https://github.com/bepass-org/oblivion-desktop/wiki/The-warp-plus-file-is-not-found) | Windows |
