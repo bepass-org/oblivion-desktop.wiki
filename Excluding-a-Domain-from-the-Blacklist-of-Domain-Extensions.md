@@ -2,9 +2,9 @@ In version 2.68 and later of Oblivion Desktop, it is now possible to exclude a s
 
 To do this, you need to type the following command:
 
-`domain:!test.ir
+`domain:!test.ir`
 
-domain:*.ir`
+`domain:*.ir`
 
 These settings apply in system proxy or TUN mode. However, make sure to place the ! character before the domain name you want to exclude, and ensure that this rule appears before the domain:*.ir rule.
 
@@ -19,9 +19,9 @@ These settings apply in system proxy or TUN mode. However, make sure to place th
 برای این منظور باید چنین دستوری را تایپ نمایید:
 </div>
 
-`domain:!test.ir
+`domain:!test.ir`
 
-domain:*.ir`
+`domain:*.ir`
 
 <div dir="rtl">
 این تنظیمات در حالت system proxy یا tun کاربرد دارد، اما باید قبل از نام دامنه‌ی موردنظر کاراکتر ! را قرار داده و این‌رول قبل از رول domain:*.ir قرار گیرد.
