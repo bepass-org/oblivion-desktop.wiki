@@ -103,9 +103,9 @@ If you want to add a program (for example, Figma), enter the following code:
 
 **Note 1:** _Each code should be placed on a separate line and end with a comma._
 
-**Note 2:** The program blocking command only works in tunnel connection mode.
+**Note 2:** _The program blocking command only works in tunnel connection mode._
 
-**Note 3:** To find the program names, go to Task Manager and navigate to the Details tab.
+**Note 3:** _To find the program names, go to Task Manager and navigate to the Details tab._
 
 
 
