@@ -106,6 +106,8 @@ _برای بدست‌آوردن نام برنامه‌ها به تسک‌منی�
 
 <hr />
 
+<div dir="ltr">
+
 **Follow these steps:**
 * Go to the software menu and the Network Settings section
 * Click on the Blacklist option in the list
@@ -156,3 +158,4 @@ To do this, you need to type the following command:
 
 These settings apply in system proxy or TUN mode. However, make sure to place the `!` character before the domain name you want to exclude, and ensure that this rule appears before the `domain:*.ir` rule.
 
+</div>
