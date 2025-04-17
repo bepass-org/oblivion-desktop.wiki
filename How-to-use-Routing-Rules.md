@@ -47,8 +47,23 @@
 
 </div>
 
-**نکته:**
+اگر قصد افزودن یک برنامه (مثلا فیگما) را دارید، کد زیر را درج کنید:
+
+<div dir="ltr">
+
+`app:Figma,`
+
+</div>
+
+**نکته ۱:**
 _هر کد در یک خط قرار گرفته و با کاما خاتمه می‌یابد_
+
+**نکته ۲:**
+_دستور مسدودسازی برنامه‌ها تنها در حالت اتصال تانل کار می‌کنند_
+
+**نکته ۳:**
+_برای بدست‌آوردن نام برنامه‌ها به تسک‌منیجر و سربرگ Details بروید_
+
 
 </div>
 
@@ -82,5 +97,15 @@ If you want to add an IP range, enter the following code:
 
 `range:192.168.1.*,`
 
-**Note:** _Each code should be placed on a separate line and end with a comma._
+If you want to add a program (for example, Figma), enter the following code:
+
+`app:Figma,`
+
+**Note 1:** _Each code should be placed on a separate line and end with a comma._
+
+**Note 2:** The program blocking command only works in tunnel connection mode.
+
+**Note 3:** To find the program names, go to Task Manager and navigate to the Details tab.
+
+
 
