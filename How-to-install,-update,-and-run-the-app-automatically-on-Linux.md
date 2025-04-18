@@ -91,9 +91,8 @@ cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
 
 </div>
 
-`uname -m`
-
-`cat /etc/os-release`
+```uname -m
+cat /etc/os-release```
 
 <div dir="rtl">
 
@@ -101,9 +100,8 @@ cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
 
 </div>
 
-`cd ~/Downloads`
-
-`sudo dpkg -i oblivion-desktop-linux-amd64.deb`
+```cd ~/Downloads
+sudo dpkg -i oblivion-desktop-linux-amd64.deb```
 
 
 <div dir="rtl">
@@ -112,7 +110,7 @@ cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
 
 </div>
 
-`sudo apt -f install`
+```sudo apt -f install```
 
 <div dir="rtl">
 
@@ -124,7 +122,7 @@ cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
 
 </div>
 
-`oblivion-desktop --no-sandbox`
+```oblivion-desktop --no-sandbox```
 
 <div dir="rtl">
 
@@ -132,9 +130,8 @@ cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
 
 </div>
 
-`cd /usr/share/applications`
-
-`sudo nano /usr/share/applications/oblivion-desktop.desktop`
+```cd /usr/share/applications
+sudo nano /usr/share/applications/oblivion-desktop.desktop```
 
 
 <div dir="rtl">
@@ -143,11 +140,11 @@ cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
 
 </div>
 
-`Exec=/opt/oblivion-desktop/oblivion-desktop --no-sandbox %U`
+```Exec=/opt/oblivion-desktop/oblivion-desktop --no-sandbox %U```
 
 <div dir="rtl">
 
-سپس بر روی CTRL+X و Y و اینتر بزنید، تا تغییرات ذخیره شوند
+سپس بر روی CTRL+X ، بعد Y و در نهایت اینتر بزنید، تا تغییرات ذخیره شوند
 
 
 <hr />
@@ -156,6 +153,5 @@ cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
 
 </div>
 
-`mkdir -p ~/.config/autostart`
-
-`cd /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/`
+```mkdir -p ~/.config/autostart
+cd /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/```
