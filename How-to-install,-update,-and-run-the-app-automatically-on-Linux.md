@@ -81,6 +81,8 @@ cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
 ```
 
 
+<hr />
+
 <div dir="rtl">
 
 ## نحوه نصب، بروزرسانی و اجرای خودکار برنامه در لینوکس
