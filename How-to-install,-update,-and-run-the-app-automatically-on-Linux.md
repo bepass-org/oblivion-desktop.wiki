@@ -91,8 +91,8 @@ cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
 
 </div>
 
-```uname -m
-cat /etc/os-release```
+<code>uname -m
+cat /etc/os-release</code>
 
 <div dir="rtl">
 
@@ -100,8 +100,8 @@ cat /etc/os-release```
 
 </div>
 
-```cd ~/Downloads
-sudo dpkg -i oblivion-desktop-linux-amd64.deb```
+<code>cd ~/Downloads
+sudo dpkg -i oblivion-desktop-linux-amd64.deb</code>
 
 
 <div dir="rtl">
@@ -132,7 +132,6 @@ sudo dpkg -i oblivion-desktop-linux-amd64.deb```
 
 ```cd /usr/share/applications
 sudo nano /usr/share/applications/oblivion-desktop.desktop```
-
 
 <div dir="rtl">
 
