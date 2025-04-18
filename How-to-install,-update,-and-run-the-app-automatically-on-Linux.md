@@ -1,3 +1,86 @@
+
+To install or update the app, first download the latest version that matches your system architecture in `.deb` format from [here](https://github.com/bepass-org/oblivion-desktop/releases/latest#download).
+
+* If you're unsure which version to download, open your terminal and run the following commands:
+
+
+
+```
+uname -m
+cat /etc/os-release
+```
+
+
+
+Navigate to the folder where the file was downloaded, and install the package (for example, `oblivion-desktop-linux-amd64.deb`) using the following commands:
+
+
+
+```
+cd ~/Downloads
+sudo dpkg -i oblivion-desktop-linux-amd64.deb
+```
+
+
+
+If you encounter the error `dependency problems - leaving unconfigured`, run:
+
+
+
+```
+sudo apt -f install
+```
+
+
+
+* If you're upgrading from an older version to a newer one, simply follow the same steps as installation.
+
+<hr />
+
+To [run the application](https://github.com/bepass-org/oblivion-desktop/wiki/The-error-FATAL:setuid_sandbox_host), use the following command in your terminal:
+
+
+
+```
+oblivion-desktop --no-sandbox
+```
+
+
+For easier access, you can create or edit the app's desktop shortcut:
+
+
+
+```
+cd /usr/share/applications
+sudo nano /usr/share/applications/oblivion-desktop.desktop
+```
+
+
+
+In the text editor, update the `Exec` line to:
+
+
+
+```
+Exec=/opt/oblivion-desktop/oblivion-desktop --no-sandbox %U
+```
+
+
+
+Then press `CTRL+X`, then `Y`, and hit `Enter` to save and exit.
+
+<hr />
+
+To launch the app automatically at system startup, use the following commands:
+
+
+
+```
+mkdir -p ~/.config/autostart
+cp /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/
+```
+
+
 <div dir="rtl">
 
 ## نحوه نصب، بروزرسانی و اجرای خودکار برنامه در لینوکس
