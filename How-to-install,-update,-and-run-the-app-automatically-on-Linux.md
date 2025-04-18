@@ -110,7 +110,7 @@ sudo dpkg -i oblivion-desktop-linux-amd64.deb</code>
 
 </div>
 
-```sudo apt -f install```
+<code>sudo apt -f install</code>
 
 <div dir="rtl">
 
@@ -122,7 +122,7 @@ sudo dpkg -i oblivion-desktop-linux-amd64.deb</code>
 
 </div>
 
-```oblivion-desktop --no-sandbox```
+<code>oblivion-desktop --no-sandbox</code>
 
 <div dir="rtl">
 
@@ -130,8 +130,8 @@ sudo dpkg -i oblivion-desktop-linux-amd64.deb</code>
 
 </div>
 
-```cd /usr/share/applications
-sudo nano /usr/share/applications/oblivion-desktop.desktop```
+<code>cd /usr/share/applications
+sudo nano /usr/share/applications/oblivion-desktop.desktop</code>
 
 <div dir="rtl">
 
@@ -139,7 +139,7 @@ sudo nano /usr/share/applications/oblivion-desktop.desktop```
 
 </div>
 
-```Exec=/opt/oblivion-desktop/oblivion-desktop --no-sandbox %U```
+<code>Exec=/opt/oblivion-desktop/oblivion-desktop --no-sandbox %U</code>
 
 <div dir="rtl">
 
@@ -152,5 +152,5 @@ sudo nano /usr/share/applications/oblivion-desktop.desktop```
 
 </div>
 
-```mkdir -p ~/.config/autostart
-cd /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/```
+<code>mkdir -p ~/.config/autostart
+cd /usr/share/applications/oblivion-desktop.desktop ~/.config/autostart/</code>
