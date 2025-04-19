@@ -14,7 +14,7 @@ Welcome to the oblivion-desktop wiki 🧡
 | [Displaying the current country's IP in the Warp method / نمایش آی‌پی کشور جاری در متد وارپ](https://github.com/bepass-org/oblivion-desktop/wiki/Displaying-the-current-country's-IP-in-the-Warp-method) | General |
 | [Fixing Connection Issues in Tun Mode / رفع مشکل اتصال در حالت تانل](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Connection-Issues-in-Tun-Mode) | Windows |
 | [Improper Functionality of Certain Services / کارکرد نادرست برخی‌از سرویس‌ها](https://github.com/bepass-org/oblivion-desktop/wiki/Improper-Functionality-of-Certain-Services) | General |
-| [How to install, update, and run the app automatically on Linux / نحوه نصب، بروزرسانی و اجرای خودکار برنامه در لینوکس](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-install-or-update-&-run-the-app-automatically-on-Linux) | Linux |
+| [How to install, update, and run the app automatically on Linux / نحوه نصب، بروزرسانی و اجرای خودکار در لینوکس](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-install-or-update-&-run-the-app-automatically-on-Linux) | Linux |
 
 <hr / >
 
