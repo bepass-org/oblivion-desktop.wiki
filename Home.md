@@ -15,6 +15,7 @@ Welcome to the oblivion-desktop wiki 🧡
 | [Fixing Connection Issues in Tun Mode / رفع مشکل اتصال در حالت تانل](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Connection-Issues-in-Tun-Mode) | Windows |
 | [Improper Functionality of Certain Services / کارکرد نادرست برخی‌از سرویس‌ها](https://github.com/bepass-org/oblivion-desktop/wiki/Improper-Functionality-of-Certain-Services) | General |
 | [How to install, update, and run the app automatically on Linux / نحوه نصب، بروزرسانی و اجرای خودکار در لینوکس](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-install-or-update-&-run-the-app-automatically-on-Linux) | Linux |
+| [Fixing the "set ipv6 address: Element not found" Error / رفع خطای آیپی‌ ورژن ۶](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-the-set-ipv6-address:-Element-not-found-Error) | Windows |
 
 <hr / >
 
