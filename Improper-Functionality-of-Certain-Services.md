@@ -10,7 +10,7 @@
 - امتحان‌کردن روش‌های مختلف اتصال (مانند گول، یا لوکیشن‌های دیگر سایفون)
 - پیکربندی سیستم با متد TUN
 
-اگر از طریق روش‌های یادشده پاسخ مناسب دریافت نکردید، ممکن است وارپ بر روی سرویس موردنظر شما مسدود یا محدود شده باشد.
+اگر از طریق روش‌های یادشده پاسخ مناسب دریافت نکردید، ممکن است وارپ بر روی سرویس موردنظر شما مسدود یا [محدود شده](https://github.com/bepass-org/oblivion-desktop/issues/874#issuecomment-2869520273) باشد.
 
 
 </div>
@@ -26,4 +26,4 @@ Suggested Solutions:
 - Configure your system using the TUN method.
 
 
-If these methods do not resolve the issue, the Warp service may be blocked or restricted for the specific service you are trying to access.
+If these methods do not resolve the issue, the Warp service may be blocked or [restricted](https://github.com/bepass-org/oblivion-desktop/issues/874#issuecomment-2869520273) for the specific service you are trying to access.
