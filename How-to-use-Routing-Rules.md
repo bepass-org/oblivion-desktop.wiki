@@ -99,7 +99,7 @@ _برای بدست‌آوردن نام برنامه‌ها به تسک‌منی�
 </div>
 <div dir="rtl">
 
-این تنظیمات در حالت system proxy یا tun کاربرد دارد، اما باید قبل از نام دامنه‌ی موردنظر کاراکتر `!` را قرار داده و این‌رول قبل از رول `domain:*.ir` قرار گیرد.
+این تنظیمات در حالت tun کاربرد دارد، اما باید قبل از نام دامنه‌ی موردنظر کاراکتر `!` را قرار داده و این‌رول قبل از رول `domain:*.ir` قرار گیرد.
 
 </div>
 
@@ -156,6 +156,6 @@ To do this, you need to type the following command:
 
 `domain:*.ir`
 
-These settings apply in system proxy or TUN mode. However, make sure to place the `!` character before the domain name you want to exclude, and ensure that this rule appears before the `domain:*.ir` rule.
+These settings apply in TUN mode. However, make sure to place the `!` character before the domain name you want to exclude, and ensure that this rule appears before the `domain:*.ir` rule.
 
 </div>
