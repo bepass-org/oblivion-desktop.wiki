@@ -7,6 +7,8 @@ If using the `--disable-gpu-sandbox` switch fixes the problem of the app not ope
 
 It’s also possible that the problem is related to Electron (the core of Oblivion Desktop), and we are working to fix these issues through regular updates.
 
+> P.S. Always use the latest version of Oblivion Desktop.
+
 <hr />
 
 <div dir="rtl">
@@ -26,5 +28,7 @@ It’s also possible that the problem is related to Electron (the core of Oblivi
 اگر با استفاده از سوییچ `--disable-gpu-sandbox` مشکل باز نشدن برنامه حل شد، توصیه می‌شود کارت گرافیک و درایورهای آن را به‌روزرسانی کنید و در صورت امکان، تنظیمات محیط گرافیکی (مثلاً بین X11 و Wayland) را بررسی نمایید، چرا که این راه‌حل موقتی است و به عنوان راه‌حل دائمی پیشنهاد نمی‌شود.
 
 البته احتمال دارد مشکل از خود Electron (هسته برنامه Oblivion Desktop) نیز باشد که ما در تلاشیم با به‌روزرسانی‌های مکرر، این مشکلات ناخواسته برطرف شوند.
+
+> پی‌نوشت: همواره از آخرین نسخه از ابلیویون دسکتاپ استفاده کنید.
 
 </div>
