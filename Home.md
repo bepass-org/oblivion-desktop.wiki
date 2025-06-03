@@ -26,7 +26,7 @@ Welcome to the oblivion-desktop wiki 🧡
 |:-------|:------------------------------------------------------------------------|
 | [Fixing Program Usage Issues in Telegram / رفع مشکل استفاده از برنامه در تلگرام](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Program-Usage-Issues-in-Telegram) | SystemProxy |
 | [Fixing Usage Issues in Firefox / رفع مشکل استفاده در مرورگر فایرفاکس](https://github.com/bepass-org/oblivion-desktop/wiki/Fixing-Usage-Issues-in-Firefox-Browser) | SystemProxy |
-| [Encountering the Command Failed: tasklist Error / مواجهه با خطای تسک‌لیست](https://github.com/bepass-org/oblivion-desktop/wiki/Encountering-the-Command-Failed:-tasklist-Error) | macOS |
+| [Encountering the Command Failed: tasklist Error / مواجهه با خطای تسک‌لیست](https://github.com/bepass-org/oblivion-desktop/wiki/Encountering-the-Command-Failed:-tasklist-Error) | Windows |
 | [“Oblivion Desktop” is damaged and can’t be opened](https://github.com/bepass-org/oblivion-desktop/wiki/Oblivion-Desktop-is-damaged-and-can%E2%80%99t-be-opened) | macOS |
 | [Windows 7 and 8 Or Entry Point Not Found](https://github.com/bepass-org/oblivion-desktop/issues/76) | Windows |
 | [LaunchProcess: failed to execvp](https://github.com/bepass-org/oblivion-desktop/wiki/LaunchProcess:-failed-to-execvp(Ubuntu-24.04)) | Linux |
