@@ -33,6 +33,7 @@ Welcome to the oblivion-desktop wiki 🧡
 | [The system proxy does not work properly / سیستم پروکسی به درستی کار نمی‌کند](https://github.com/bepass-org/oblivion-desktop/wiki/The-system-proxy--on-Linux-(KDE)-does-not-work-properly) | Linux |
 | [An attempt was made to access a socket in a way forbidden by its access permissions](https://github.com/bepass-org/oblivion-desktop/wiki/An-attempt-was-made-to-access-a-socket-in-a-way-forbidden-by-its-access-permissions) | Windows |
 | [The error FATAL:setuid_sandbox_host / مشکل اجرا نشدن برنامه](https://github.com/bepass-org/oblivion-desktop/wiki/The-error-FATAL:setuid_sandbox_host) | Linux |
+| [How to Fix Blank Screen and OpenGL Error / چطور صفحه خالی و خطای OpenGL را رفع کنیم](https://github.com/bepass-org/oblivion-desktop/wiki/How-to-Fix-Blank-Screen-and-OpenGL-Error) | Linux |
 
 <hr / >
 
