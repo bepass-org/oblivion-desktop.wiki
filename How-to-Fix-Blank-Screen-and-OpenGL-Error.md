@@ -1,7 +1,10 @@
 If after launching the app you see a blank screen and the log shows an error like `eglInitialize OpenGL failed` or a similar message, the issue is likely due to incompatibility with your graphics card driver or the system’s graphical environment settings.
 
 To test, you can run the app with this command:
+
 `oblivion-desktop --no-sandbox --disable-gpu-sandbox`
+or
+`oblivion-desktop --no-sandbox --gtk-version=3`
 
 If using the `--disable-gpu-sandbox` switch fixes the problem of the app not opening, it is recommended to update your graphics card and its drivers. Also, if possible, check your graphical environment settings (for example, whether you are using X11 or Wayland), since this solution is temporary and not meant as a permanent fix.
 
@@ -22,6 +25,8 @@ It’s also possible that the problem is related to Electron (the core of Oblivi
 </div>
 
 `oblivion-desktop --no-sandbox --disable-gpu-sandbox`
+یا
+`oblivion-desktop --no-sandbox --gtk-version=3`
 
 <div dir="rtl">
 
