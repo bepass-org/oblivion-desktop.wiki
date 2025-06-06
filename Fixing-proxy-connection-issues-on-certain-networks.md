@@ -1,4 +1,4 @@
-If you have not been able to connect through Oblivion Desktop, please check the following steps in order:
+If you have not been able to connect through Oblivion Desktop, check the following steps in order:
 
 ### Step One
 - Check the device’s internet connection status  
