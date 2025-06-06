@@ -23,7 +23,7 @@ If you have not been able to connect through Oblivion Desktop, check the followi
 
 ### Step Five
 If none of the above steps work, Warp Plus may be restricted on your internet.  
-In this case, create an issue in the [warp-plus repository](https://github.com/bepass-org/warp-plus/issues) explaining the situation (including logs), and wait for the next update of the application.
+In this case, create an issue in the [warp-plus repository](https://github.com/bepass-org/warp-plus/issues) explaining the situation (including the name of your internet service provider and the log), and wait for the next update of the application.
 
 <hr />
 
