@@ -1,15 +1,29 @@
-If you are unable to connect via Oblivion Desktop, follow the steps below:
+If you have not been able to connect through Oblivion Desktop, please check the following steps in order:
 
-1. Check your internet connection status  
-2. Ensure System Date and Time Are Correct
-3. Try connecting with the default endpoint and disable the "Reserved" option  
-4. Try connecting with the default endpoint and enable the "Reserved" option  
-5. Test other connection methods (Warp / Gool / Psiphon)  
-6. Use multiple [custom endpoints](https://ircfspace.github.io/endpoint/) randomly  
-7. Use [third-party scanners](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) to find a suitable endpoint  
-8. Use a Custom Test Path in Warp Settings
+### Step One
+- Check the device’s internet connection status  
+- Make sure the system date and time are set correctly  
+- Update to the [latest version](https://github.com/bepass-org/oblivion-desktop/releases) of the application
 
-If the above steps don't resolve the issue, Warp might be restricted on your network. In this case, you will need to wait for the next [Warp-Plus](https://github.com/bepass-org/warp-plus) update.
+### Step Two
+- Try multiple times with the default endpoint (built-in scanner)  
+- Randomly test the latest [custom endpoints](https://ircfspace.github.io/endpoint/)  
+- Use [external scanners](https://telegra.ph/Finding-the-Right-Endpoint-Using-EP-Scanner-06-17) to find a suitable endpoint  
+
+### Step Three
+- Use a different test route in the Warp settings  
+- Change the configuration to system proxy (if it is set to Tun)  
+- Switch between different connection methods (Warp, Gool, or Psiphon)  
+
+### Step Four
+- Ensure that the portable and installer versions are not installed simultaneously  
+- Check that `warp-plus` has access in the system firewall:  
+  `Control Panel\System and Security\Windows Defender Firewall\Allowed apps`  
+- Reset the application settings (then retry Steps Two and Three from the guide)
+
+### Step Five
+If none of the above steps work, Warp Plus may be restricted on your internet.  
+In this case, create an issue in the [warp-plus repository](https://github.com/bepass-org/warp-plus/issues) explaining the situation (including logs), and wait for the next update of the application.
 
 <hr />
 
@@ -36,7 +50,7 @@ If the above steps don't resolve the issue, Warp might be restricted on your net
 
 ### قدم چهارم
 - اطمینان از آنکه نسخه پرتابل و اینستالر به‌طور همزمان نصب نباشند  
-- بررسی دسترسی داشتن `warp-plus` در فایروال سیستم:  
+- [بررسی](https://github.com/bepass-org/oblivion-desktop/issues/908#issuecomment-2900833332) دسترسی داشتن `warp-plus` در فایروال سیستم:  
   `Control Panel\System and Security\Windows Defender Firewall\Allowed apps`  
 - بازیابی تنظیمات برنامه (و امتحان‌کردن مجدد قدم‌های دوم و سوم از راهنما)
 
