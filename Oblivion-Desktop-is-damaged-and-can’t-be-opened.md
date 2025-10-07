@@ -45,9 +45,14 @@ The related issue: [#206](https://github.com/bepass-org/oblivion-desktop/issues/
 
 ***
 
+<div dir="rtl">
+
 برای رفع خطای "Oblivion Desktop خراب است و نمی‌تواند باز شود" در macOS، دستورهای زیر را در ترمینال اجرا کنید:
 
+</div>
+
 `sudo spctl --master-disable`
+
 `xattr -cr /Applications/Oblivion-Desktop.app`
 
 <div dir="rtl">
