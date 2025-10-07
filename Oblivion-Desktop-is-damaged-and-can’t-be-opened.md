@@ -50,7 +50,9 @@ The related issue: [#206](https://github.com/bepass-org/oblivion-desktop/issues/
 `sudo spctl --master-disable`
 `xattr -cr /Applications/Oblivion-Desktop.app`
 
-آشنایی با spctl --master-disable و دلیل نیاز به آن
+<div dir="rtl">
+
+### آشنایی با spctl --master-disable و دلیل نیاز به آن
 
 در macOS قابلیتی به نام Gatekeeper وجود دارد که فقط اجازه اجرای برنامه‌هایی را می‌دهد که توسط اپل ساین و نوتارایز شده‌اند.
 از آن‌جا که Oblivion Desktop ساین و نوتارایز نشده است، ممکن است macOS جلوی اجرای آن را با پیغام زیر بگیرد:
@@ -69,15 +71,27 @@ Oblivion Desktop یک پروژه‌ی کاملاً متن‌باز است که �
 
 برای دور زدن محدودیت‌های macOS و اجرای Oblivion Desktop به‌صورت موقت، می‌توانید Gatekeeper را غیرفعال کنید:
 
+</div>
+
 `sudo spctl --master-disable`
+
+<div dir="rtl">
 
 در برخی موارد، ممکن است لازم باشد ویژگی‌های extended attributes را پاک کنید تا پرچم quarantine حذف شود:
 
+</div>
+
 `xattr -cr /Applications/Oblivion-Desktop.app`
+
+<div dir="rtl">
 
 پس از اجرای موفق برنامه برای اولین‌بار، باید دوباره Gatekeeper را فعال کنید:
 
+</div>
+
 `sudo spctl --master-enable`
+
+<div dir="rtl">
 
 ### نکته مهم امنیتی
 
@@ -87,3 +101,5 @@ Oblivion Desktop یک پروژه‌ی کاملاً متن‌باز است که �
 اگرچه Oblivion Desktop ساین نشده است، اما متن‌باز، شفاف و با GitHub Actions ساخته می‌شود، بنابراین هیچ نگرانی امنیتی برای اجرای آن وجود ندارد.
 
 موضوع مرتبط: [#206](https://github.com/bepass-org/oblivion-desktop/issues/206)
+
+</div>
