@@ -57,12 +57,16 @@ The related issue: [#206](https://github.com/bepass-org/oblivion-desktop/issues/
 
 <div dir="rtl">
 
-### آشنایی با spctl --master-disable و دلیل نیاز به آن
+### آشنایی با `spctl --master-disable` و دلیل نیاز به آن
 
 در macOS قابلیتی به نام Gatekeeper وجود دارد که فقط اجازه اجرای برنامه‌هایی را می‌دهد که توسط اپل ساین و نوتارایز شده‌اند.
 از آن‌جا که Oblivion Desktop ساین و نوتارایز نشده است، ممکن است macOS جلوی اجرای آن را با پیغام زیر بگیرد:
 
-“Oblivion Desktop خراب است و نمی‌تواند باز شود.”
+</div>
+
+> “Oblivion Desktop is damaged and can’t be opened.”
+
+<div dir="rtl">
 
 ### چرا برنامه ساین نشده است
 
